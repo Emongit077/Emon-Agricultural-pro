@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description">
+    <title>Agricultural details></title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- Nav section-->
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <a class="navbar-brand" href="home_Page.html"><img src="/Media/log.png" width="60" alt="logo" /></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav m-auto mb-2 mb-lg-0 fw-semibold">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="home_Page.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="farming guides_Page.html">Farming
+                                    Guides</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="crop details_Page.html">Crop
+                                    Details</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="pest control_Page.html">Pest
+                                    Control</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="contact_Page.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <form class="text-center" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+ 
+    <!-- Crop Details Section -->
+    <section>
+        <div class="container p-5 mt-5">
+            <div class="text-center ">
+                <h2 class="fw-bold text-uppercase">Crop Details</h2>
+                <p>
+                    Comprehensive details on crops, cultivation methods, soil
+                    requirements, and harvesting techniques.
+                </p>
+            </div>
+
+            <!-- Grains Section -->
+            <div class="mb-5">
+                <h2>Grains</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card">
+                            <img src="/Media/Japonica.png" class="card-img-top" alt="Rice" width="350" height="350">
+                            <div class="card-body">
+                                <h5 class="card-title">Rice</h5>
+                                <p class="card-text">
+                                    <strong>Varieties:</strong> Basmati, Jasmine, Japonica,
+                                    Indica<br />
+                                    <strong>Soil:</strong> Clayey soil, pH 5.5-7<br />
+                                    <strong>Uses:</strong> Food staple, flour, brewing
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card">
+                            <img src="/Media/wheat.png" class="card-img-top" alt="Wheat" width="350" height="350">
+                            <div class="card-body">
+                                <h5 class="card-title">Wheat</h5>
+                                <p class="card-text">
+                                    <strong>Varieties:</strong> Durum, Spelt, Hard Red Winter<br />
+                                    <strong>Soil:</strong> Loamy, pH 6-8<br />
+                                    <strong>Uses:</strong> Bread, pasta, animal feed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fruits Section -->
+            <div class="mb-5">
+                <h2>Fruits</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card">
+                            <img src="/Media/Apple.png" class="card-img-top" alt="Apple" width="350" height="350">
+                            <div class="card-body">
+                                <h5 class="card-title">Apple</h5>
+                                <p class="card-text">
+                                    <strong>Varieties:</strong> Fuji, Gala, Granny Smith<br />
+                                    <strong>Soil:</strong> Loamy, pH 5.5-7<br />
+                                    <strong>Uses:</strong> Fresh, juices, baking
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card">
+                            <img src="/Media/Banana.png" class="card-img-top" alt="Banana" width="350" height="350">
+                            <div class="card-body">
+                                <h5 class="card-title">Banana</h5>
+                                <p class="card-text">
+                                    <strong>Varieties:</strong> Cavendish, Plantain<br />
+                                    <strong>Soil:</strong> Loamy, pH 6-7.5<br />
+                                    <strong>Uses:</strong> Chips, desserts
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer section  -->
+    <footer class="bg-info text-danger">
+        <div class="container">
+            <div class="text-center mt-5 p-3">
+                <p>&copy; 2026 Agricultural Developed by <a href="https://www.facebook.com/"
+                        class="text-decoration-none">Emon Molla</a>
+                </p>
+                <p id="Emon"></p>
+                <script src="/js/input.js"></script>
+
+            </div>
+        </div>
+
+    </footer>
+    <script src="/js/bootstrap.bundle.js"></script>
+    <script>
+        const btn = document.getElementById('submitBtn');
+
+
+        btn.addEventListener('click', function (event) {
+            event.preventDefault();
+
+            alert('Success! Your form has been submitted.');
+        });
+    </script>
+</body>
+
+</html>

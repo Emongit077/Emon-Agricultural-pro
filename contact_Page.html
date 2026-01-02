@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description">
+    <title>Agricultural details></title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- Nav section-->
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <a class="navbar-brand" href="home_Page.html"><img src="/Media/log.png" width="60" alt="logo" /></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav m-auto mb-2 mb-lg-0 fw-semibold">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="home_Page.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="farming guides_Page.html">Farming
+                                    Guides</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="crop details_Page.html">Crop
+                                    Details</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="pest control_Page.html">Pest
+                                    Control</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="contact_Page.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <form class="text-center" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- contact section start -->
+    <section>
+        <div class="text-center mb-4">
+            <h2 class="fw-bold text-uppercase">Contact Us</h2>
+        </div>
+        <div class="container shadow p-2 mb-5 bg-body rounded w-50">
+            <div class="mb-3 bg-info">
+                <label for="exampleFormControlInput1" class="form-label ">Name:</label>
+                <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Enter Your Name">
+            </div>
+            <div class="mb-3 bg-success">
+                <label for="exampleFormControlInput1" class="form-label ">Email:</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Enter Your Email">
+            </div>
+            <div class="mb-3 bg-warning">
+                <label for="exampleFormControlInput1" class="form-label ">Mobile Number:</label>
+                <input type="number" class="form-control" id="exampleFormControlInput1"
+                    placeholder="Enter Your Mobile Number">
+            </div>
+            <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label">Your Inquiry:</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1"
+                    placeholder="Describe your inquiry or request" rows="3"></textarea>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary" id="submitBtn">Submit</button>
+            </div>
+        </div>
+        <!--  agricultural Section -->
+        <div class="col text-center">
+            <div class="mt-4">
+                <h3>Contact Agricultural Extension Services</h3><br>
+                <div class="d-flex justify-content-center">
+                    <div class="card shadow text-center me-3">
+                        <div class="card-body">
+                            <h5 class="card-title bg-info">Phone</h5>
+                            <p class="card-text">+880 0177787657</p>
+                        </div>
+                    </div>
+                    <div class="card shadow text-center">
+                        <div class="card-body ">
+                            <h5 class="card-title bg-danger">Email</h5>
+                            <p class="card-text">helpagriculture1@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer section  -->
+    <footer class="bg-info text-danger">
+        <div class="container">
+            <div class="text-center mt-5 p-3">
+                <p>&copy; 2026 Agricultural Developed by <a href="https://www.facebook.com/"
+                        class="text-decoration-none">Emon Molla</a>
+                </p>
+                <p id="Emon"></p>
+                <script src="/js/input.js"></script>
+
+            </div>
+        </div>
+
+    </footer>
+    <script src="/js/bootstrap.bundle.js"></script>
+    <script>
+        const btn = document.getElementById('submitBtn');
+
+
+        btn.addEventListener('click', function (event) {
+            event.preventDefault();
+
+            alert('Success! Your form has been submitted.');
+        });
+    </script>
+</body>
+
+</html>
